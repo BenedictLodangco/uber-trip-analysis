@@ -71,6 +71,18 @@ This dashboard bridges the gap by transforming raw data into **insightful busine
 - Add **customer segmentation** (repeat vs. new riders) to understand loyalty patterns.  
 - Automate **scheduled reporting** via Power BI Service and Power Automate.  
 
+## Dashboard Previews
+
+### Overview Dashboard
+![Overview](./images/Overview.png)
+
+### Time Analysis
+![Time Analysis](./images/Time%20Analysis.png)
+
+### Details Page
+![Details](./images/Details.png)
+
+
 
 
 
